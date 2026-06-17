@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8fafc;
+  --foreground: #111827;
+  --surface: #ffffff;
+  --primary: #2563eb;
+  --primary-dark: #0f172a;
+  --innovation: #14b8a6;
+  --text-secondary: #64748b;
+  --border: #e5e7eb;
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --error: #ef4444;
+  --role-candidato: #2563eb;
+  --role-empresa: #14b8a6;
+  --role-reclutador: #7c3aed;
+  --role-super-admin: #0f172a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primary-dark);
+  --color-innovation: var(--innovation);
+  --color-text-secondary: var(--text-secondary);
+  --color-border: var(--border);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-error: var(--error);
+  --color-role-candidato: var(--role-candidato);
+  --color-role-empresa: var(--role-empresa);
+  --color-role-reclutador: var(--role-reclutador);
+  --color-role-super-admin: var(--role-super-admin);
+  --font-sans: var(--font-geist-sans), Inter, ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: var(--background);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--primary) 18%, transparent);
+  color: var(--foreground);
+}
+
+
+/* ======================================================== */
+/* CUSTOM SCROLLBAR (Suave, delgada y estilo macOS)         */
+/* ======================================================== */
+
+/* Firefox */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(203, 213, 225, 0.8) transparent;
+}
+
+/* Chrome, Edge, y Safari */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px; /* Muy delgadita */
+  height: 6px;
+}
+
+/* El fondo (track) lo hacemos transparente para que no ensucie el diseño */
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent; 
+}
+
+/* La barrita que se mueve (thumb) */
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(203, 213, 225, 0.6); /* Un gris muy suave y transparente */
+  border-radius: 10px; /* Totalmente redondita */
+}
+
+/* Cuando el usuario pasa el mouse por encima de la barrita, la oscurecemos un poquito */
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(148, 163, 184, 0.8); 
+}
+
+
+/* ======================================================== */
+/* CUSTOM SCROLLBAR (Estilo tipo píldora)                   */
+/* ======================================================== */
+
+/* Para navegadores basados en WebKit (Chrome, Safari, Edge) */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px; /* Ancho delgado como en la imagen */
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent; /* Fondo invisible */
+  margin-block: 8px; /* Separación superior e inferior para que no toque los bordes */
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.3); /* Un gris/blanco semi-transparente */
+  border-radius: 9999px; /* Totalmente redondeado */
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(255, 255, 255, 0.5); /* Se ilumina un poco al pasar el mouse */
+}
+
+/* Para Firefox */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.3) transparent;
+}
